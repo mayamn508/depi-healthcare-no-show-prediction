@@ -1,0 +1,60 @@
+{
+  "final_model": {
+    "threshold": 0.234,
+    "accuracy": 0.620697463768116,
+    "precision": 0.32488876781984927,
+    "recall": 0.7919433377600709,
+    "f1": 0.4607559075397592,
+    "roc_auc": 0.745177951469628,
+    "pr_auc": 0.3780247148256019,
+    "tn": 10127,
+    "fp": 7435,
+    "fn": 940,
+    "tp": 3578,
+    "model": "Gradient Boosting",
+    "brier_calibrated": 0.1430405396463968,
+    "mean_predicted": 0.20213424242445419,
+    "actual_rate": 0.2046195652173913
+  },
+  "baseline": {
+    "majority_class_accuracy": 0.7953804347826087,
+    "no_show_rate_test": 0.2046195652173913
+  },
+  "split": {
+    "train_rows": 88441,
+    "test_rows": 22080,
+    "split_by": "PatientId (GroupShuffleSplit)",
+    "random_state": 42
+  },
+  "risk_bands": {
+    "low_below": 0.2,
+    "high_from": 0.4
+  },
+  "tuned": {
+    "decision_tree": {
+      "max_depth": 8,
+      "min_samples_leaf": 100
+    },
+    "random_forest": {
+      "max_depth": 12,
+      "min_samples_leaf": 20
+    }
+  },
+  "risk_band_table": [
+    {
+      "risk": "Low",
+      "appointments": 10934,
+      "actual_no_show_rate": 0.0831
+    },
+    {
+      "risk": "Medium",
+      "appointments": 9336,
+      "actual_no_show_rate": 0.3022
+    },
+    {
+      "risk": "High",
+      "appointments": 1810,
+      "actual_no_show_rate": 0.4354
+    }
+  ]
+}
